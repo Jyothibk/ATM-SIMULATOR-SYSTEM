@@ -8,6 +8,11 @@ This project simulates the working of an Automated Teller Machine (ATM) and prov
 The project follows a modular architecture and uses JDBC for database connectivity.
 
 ---
+<img width="861" height="608" alt="image" src="https://github.com/user-attachments/assets/048e69dd-67a2-4862-ba12-ce78163cc5e5" />
+
+
+
+
 
 # Features
 
