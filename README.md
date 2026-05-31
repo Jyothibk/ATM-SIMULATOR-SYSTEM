@@ -155,6 +155,8 @@ MySQL Database
 
 ---
 
+<img width="897" height="649" alt="image" src="https://github.com/user-attachments/assets/452138ec-a806-4a17-9757-17cccd58c7cd" />
+
 # How to Run the Project
 
 ## Step 1: Clone Repository
